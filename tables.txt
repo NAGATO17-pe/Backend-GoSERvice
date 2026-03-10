@@ -1,0 +1,32 @@
+[
+  {
+    "Tables_in_botica_db": "alertas_stock"
+  },
+  {
+    "Tables_in_botica_db": "alertas_stocks"
+  },
+  {
+    "Tables_in_botica_db": "clientes"
+  },
+  {
+    "Tables_in_botica_db": "detalle_venta"
+  },
+  {
+    "Tables_in_botica_db": "movimientos_inventario"
+  },
+  {
+    "Tables_in_botica_db": "productos"
+  },
+  {
+    "Tables_in_botica_db": "roles"
+  },
+  {
+    "Tables_in_botica_db": "tiendas"
+  },
+  {
+    "Tables_in_botica_db": "usuarios"
+  },
+  {
+    "Tables_in_botica_db": "ventas"
+  }
+]
